@@ -26,7 +26,6 @@ print(set1)
 
 set1.pop()
 print(set1)
-
 # clear 
 set1.clear()
 print(set1)
